@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Area Calculator</title>
+    </head>
+    <body>
+        <h1><marquee>Perimetre Calculator</marquee></h1>
+        <script>
+        var choice =prompt("Welcome to perimetre calculator. \n Enter your choice. \n 1.perimetre of rectangle \n 2.perimetre of triangle \n 3.perimetre of circle \n 4.perimetre of paralellogram");
+        if (choice == "1") {
+        var l =prompt("Enter the length");
+        var w = prompt("Enter the width");
+        var result =Number(l) + Number(w) * Number(l) + Number(w);
+        alert("the area is "+ result);
+        }
+        if (choice == "2") {
+        var h = prompt("Enter the height");
+        var b = prompt("Enter the base");
+        var result = 0.5*Number(h) + Number(b) + Number(h);
+        alert("the area is " + result);
+        }
+        if (choice == "3") {
+        var c = prompt("Enter the circumference");
+        var result = 3.14*Number(c) * Number(c);
+        alert("the area is " + result);
+        }
+        if (choice == "4") {
+        var h = prompt("Enter the height");
+        var b = prompt("Enter the base");
+        var result = Number(h) + Number(b) * Number(h) + Number(b);
+        alert("the area is " + result);
+        }
+        
+        </script>
+    </body>
+</html>
